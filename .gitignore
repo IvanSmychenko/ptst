@@ -60,3 +60,4 @@ htmlcov/
 
 # OS generated
 .DS_Store  # mac, но harmless
+*.iml
